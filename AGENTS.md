@@ -44,7 +44,7 @@ What the POM contributes instead of submodules:
 | `lombok-maven-plugin` + Lombok `provided` dep | Delombok/annotation processing for the generated-script base classes. |
 | `jacoco-maven-plugin` + `sonar-maven-plugin` | Coverage at `target/site/jacoco/index.html`, feeding SonarQube analysis. |
 | Dependency block | Pins the runtime contract surface: `hu.blackbelt.judo.meta.asm.model`, `judo-dispatcher-api`, `judo-dao-api`, EMF Ecore/Common, Gson, SLF4J/Logback, OSGi Core 6.0.0 + Compendium. |
-| Test scope | JUnit 5.9.1, Mockito 4.8.0, Hamcrest 2.2 (`logback-test.xml` configures test logging). |
+| Test scope | JUnit 5.9.1, Mockito 5.25.0, Hamcrest 2.2 (`logback-test.xml` configures test logging). |
 
 ## Build commands
 
