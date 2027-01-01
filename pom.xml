@@ -57,7 +57,7 @@
 
         <judo-dao-api-version>1.0.4.20261229_164133_0459efd2_develop</judo-dao-api-version>
         <judo-dispatcher-api-version>1.0.3.20261229_164132_1164d333_develop</judo-dispatcher-api-version>
-        <judo-meta-asm-version>1.1.4.20261231_222423_00d55644_develop</judo-meta-asm-version>
+        <judo-meta-asm-version>1.1.4.20270101_180021_b8daec78_develop</judo-meta-asm-version>
 
         <!--suppress UnresolvedMavenProperty -->
         <logback-test-config>${maven.multiModuleProjectDirectory}/logback-test.xml</logback-test-config>
